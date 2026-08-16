@@ -51,4 +51,11 @@ ninja.data = [{
         handler: () => {
           window.open("https://orcid.org/0009-0003-8334-6903", "_blank");
         },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=rHz3t50AAAAJ", "_blank");
+        },
       },];
