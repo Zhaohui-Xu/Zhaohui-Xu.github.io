@@ -334,7 +334,7 @@ ASPLOS 2025 · CCF A · <a href="https://doi.org/10.1145/3676641.3716252" rel="e
 <p>作者：Lian Liu, Shixin Zhao, Bing Li, Haimeng Ren, <strong>Zhaohui Xu</strong>, Mengdi Wang, Xiaowei Li, Yinhe Han, Ying Wang<br>
 HPCA 2025 · CCF A · <a href="https://doi.org/10.1109/HPCA61900.2025.00129" rel="external nofollow noopener" target="_blank">DOI</a></p>
 
-<p><strong>研究职责：</strong> 负责结合 MLP 剪枝算法的冷热神经元高效预测。</p>
+<p><strong>研究职责：</strong> 负责预测大模型推理中的冷热神经元，指导 GPU 与 NDP-DIMM 之间的任务分配。</p>
 
 <h3 id="drift-leveraging-distribution-based-dynamic-precision-quantization-for-efficient-deep-neural-network-acceleration"><a href="https://doi.org/10.1145/3649329.3655986" rel="external nofollow noopener" target="_blank">Drift: Leveraging Distribution-based Dynamic Precision Quantization for Efficient Deep Neural Network Acceleration</a></h3>
 
@@ -342,6 +342,16 @@ HPCA 2025 · CCF A · <a href="https://doi.org/10.1109/HPCA61900.2025.00129" rel
 DAC 2024 · CCF A · <a href="https://doi.org/10.1145/3649329.3655986" rel="external nofollow noopener" target="_blank">DOI</a></p>
 
 <p><strong>研究职责：</strong> 负责硬件友好的动态混合精度量化算法研究，以及动态量化加速器的设计与实现。</p>
+
+<h2 id="代表项目与开源贡献">代表项目与开源贡献</h2>
+
+<p><strong><a href="https://github.com/tile-ai/tilelang-metax/pull/163" rel="external nofollow noopener" target="_blank">沐曦 C500 上的 MLA 解码优化</a></strong> · TileLang-MetaX · PR #163（尚未合并）</p>
+
+<p>跨查询头复用 KV 数据。在 50% 算力配额下，22 组配置的完整调用较 TileLang-MetaX 稠密基线加速 <strong>1.46–3.05 倍</strong>。</p>
+
+<p><strong><a href="https://github.com/ZongwuWang/ESSC26_llama_pq" rel="external nofollow noopener" target="_blank">EdgePQ</a></strong> · 团队项目 · <a href="https://embedded-research-competition.github.io/" rel="external nofollow noopener" target="_blank">ESWEEK 2026 嵌入式系统软件竞赛</a> · <a href="https://github.com/ZongwuWang/ESSC26_llama_pq#demo" rel="external nofollow noopener" target="_blank">查看演示</a></p>
+
+<p>将两比特乘积量化与 SIMD 查表结合，在 x86 CPU 上完成 Llama-2-7B 解码。</p>
 </div>
 
     <!-- News -->
@@ -433,8 +443,8 @@ DAC 2024 · CCF A · <a href="https://doi.org/10.1145/3649329.3655986" rel="exte
 
 
 <!-- Load Common JS -->
-<script src="../assets/js/no_defer.js?v=2781658a0a2b13ed609542042a859126"></script>
-<script defer src="../assets/js/common.js?v=c15de51d4bb57887caa2c21988d97279"></script>
+<script src="../assets/js/no_defer.js?v=ca048a975eef5bbe033f9df2a915a845"></script>
+<script defer src="../assets/js/common.js?v=16834ef17ca337500f78498c7bbc3893"></script>
 <script defer src="../assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script>
 
 <!-- Jupyter Open External Links New Tab -->
